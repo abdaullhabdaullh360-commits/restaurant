@@ -1,0 +1,189 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style-type: none;
+    font-family: "Poppins", sans-serif;
+}
+
+img {
+    width: 80px;
+    height: 50px;
+}
+
+body {
+    min-height: 100vh;
+    background-image: url("صور/Gourmet\ Burger\ Feast\ with\ Fries.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.contanier {
+    min-height: 100vh;
+}
+
+.headder {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    margin: 7px auto;
+    padding: 0 15px;
+    height: 50px;
+    width: 90%;
+    /* margin: sauto; */
+    background-color: rgb(18 17 17 / 50%);
+    border-radius: 15px;
+    border: 1px solid #FCBF49;
+}
+
+.links {
+    display: flex;
+    justify-content: center;
+}
+
+.links ul {
+    display: flex;
+    margin-top: 10px;
+}
+
+.links ul li {
+    margin-left: 30px;
+}
+
+.links ul li a {
+    font-size: 12px;
+    font-weight: bold;
+    color: #fff;
+    width: 40px;
+    height: 35px;
+    transition: 0.3s ease;
+    padding: 8px;
+}
+
+.links ul li a:hover {
+    border-radius: 15px;
+    background-color: #FCBF49;
+    color: #000;
+}
+
+.leftHeader {
+    display: flex;
+    align-items: center;
+}
+
+.leftHeader a {
+    color: #fff;
+    font-size: 20px;
+    margin: 0 20px;
+}
+
+.leftHeader button {
+    padding: 5px 10px;
+    color: #fff;
+    border-radius: 15px;
+    margin: 20px;
+    background-color: red;
+    border: none;
+}
+
+.main {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+    position: relative;
+}
+
+.italicH {
+    font-family: "Corinthia", cursive;
+    font-weight: bolder;
+    font-size: 40px;
+    color: #FCBF49;
+    text-decoration: underline;
+}
+
+.head_1 {
+    color: #FFF8E7;
+    font-size: 50px;
+}
+
+.head_i {
+    font-family: "Corinthia", cursive;
+    color: #FCBF49;
+    margin-left: 40px;
+    font-size: 70px;
+    font-weight: bolder;
+}
+
+.pra {
+    color: #FFF8E7;
+}
+
+.btn {
+    position: absolute;
+    bottom: 10px;
+}
+
+.btn a {
+    background-color: rgb(18 17 17 / 50%);
+    border: 1px solid #FFF8E7;
+    width: 25px;
+    height: 15px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    color: #FFF8E7;
+    transition: 0.7s ease;
+}
+
+.btn a:hover {
+    background-color: red;
+}
+
+.btn i {
+    margin: 0 10px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    margin: 7px auto;
+    padding: 0 15px;
+    height: 70px;
+    width: 90%;
+    /* margin: sauto; */
+    background-color: rgb(18 17 17 / 50%);
+    border-radius: 15px;
+    border: 1px solid #FCBF49;
+
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+
+.box:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -50px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2px;
+    height: 50px;
+    background-color: #FFF8E7;
+}
+
+.box .text {
+    color: #FFF8E7;
+}
+
+.box .art i {
+    color: #FCBF49;
+    font-size: 35px;
+    margin: 10px;
+}
